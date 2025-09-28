@@ -8,7 +8,6 @@
     let employees = [];
     let idCounter = 1;
 
-    // Render Employees
     function renderEmployees() {
       employeeList.innerHTML = "";
       if (employees.length === 0) {
@@ -30,7 +29,6 @@
       });
     }
 
-    // Add Employee
     addUserBtn.addEventListener("click", () => {
       const name = empName.value.trim();
       const profession = empProfession.value.trim();
@@ -53,7 +51,7 @@
       formMessage.textContent = "Success : Employee Added!";
       formMessage.className = "message success";
 
-      // Reset inputs
+
       empName.value = "";
       empProfession.value = "";
       empAge.value = "";
@@ -61,11 +59,9 @@
       renderEmployees();
     });
 
-    // Delete Employee
     function deleteEmployee(id) {
       employees = employees.filter(emp => emp.id !== id);
       renderEmployees();
     }
 
-    // Initial render
     renderEmployees();

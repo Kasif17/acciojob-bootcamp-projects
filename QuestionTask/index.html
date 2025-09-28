@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .error{
+            color:red
+        }
+    </style>
+</head>
+<body>
+    <h2>Question and Answer :-</h2>
+    <form action="" id="form-Quiz">
+        <label for="">Question</label>
+        <input type="text" id="question" placeholder="Enter Question">
+        <span class="error" id="error1"></span>
+
+        <label for="">Answer:- </label>
+        <input type="text" id="ans1" placeholder="Enter Answer 1">
+        <span class="error" id="error2"></span>
+
+        <label for="">Answer 2 :- </label>
+        <input type="text" id="ans2" placeholder="Enter Answer 2">
+        <span class="error" id="error3"></span>
+
+        <button id="submit" type="submit">submit</button>
+
+    </form>
+
+    <ul id="quiz-list"></ul>
+    <script src="index.js"></script>
+</body>
+</html>
