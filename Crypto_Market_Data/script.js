@@ -15,7 +15,7 @@ async function fetchData() {
   } catch (err) {
     console.error("Error fetching data:", err);
   }
-}
+} 
 
 // ✅ Render Table
 function renderTable(data) {

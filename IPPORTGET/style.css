@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #141414;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  padding: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+.left-section, .right-section {
+  display: inline-block;
+  vertical-align: top;
+  width: 45%;
+  padding: 20px;
+}
+
+.banner {
+  width: 150px;
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  background: #9a8cff;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+#postOfficeContainer {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: #2f2f44;
+  padding: 15px;
+  border-radius: 8px;
+}
